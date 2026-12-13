@@ -297,3 +297,14 @@ Each tagged release also gets its own version DOI, listed on the Zenodo record.
 `CITATION.cff` carries the same metadata in a form GitHub reads.
 
 Paper citation details will be added upon publication.
+
+## About the lab
+
+This repository is part of the [Saiiara Research Lab](https://claude.ai/artifact/Vm1MHphNNtptPfYcsDYwWd) at Universiti Malaya. Saiiara stands for Security and AI for Intelligent Autonomy and Resilient Architectures. The lab studies how AI and security meet in connected and autonomous systems on land, in the air, and at sea.
+
+The lab is led by Dr. Sarah Al-Shareeda, Senior Lecturer, Department of Computer Systems and Technology, Faculty of Computer Science and Information Technology, Universiti Malaya.
+
+- Lab website: https://claude.ai/artifact/Vm1MHphNNtptPfYcsDYwWd
+- ORCID: https://orcid.org/0000-0001-6337-0453
+- Google Scholar: https://scholar.google.com/citations?user=ygtTtgQAAAAJ
+- Contact: salshareeda@um.edu.my
